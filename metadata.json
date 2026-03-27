@@ -1,0 +1,9 @@
+{
+  "name": "MEMORY GROUPS",
+  "description": "Create Brands Worth Remembering - Integrated Ecosystem for Computer, Gold, Parfum, and Textile.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
